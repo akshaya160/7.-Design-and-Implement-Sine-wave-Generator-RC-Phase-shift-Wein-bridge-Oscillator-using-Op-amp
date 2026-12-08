@@ -91,8 +91,6 @@ Rf = 15K *2=30KΩ
 
 
 
-
-
 **RESULT:**
 Thus a RC Phase Shift and Wien Bridge oscillators designed and tested using op-amp IC 741.
  
